@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speed Camera Alert</string>
+    <string name="camera_approaching">Приближение к камере!</string>
+    <string name="camera_distance">Расстояние до камеры: %1$d м</string>
+    <string name="current_speed">Текущая скорость: %1$d км/ч</string>
+    <string name="speed_limit">Ограничение скорости: %1$d км/ч</string>
+    <string name="location_permission_required">Необходимо разрешение на доступ к местоположению</string>
+    <string name="notification_channel_name">Уведомления о камерах</string>
+    <string name="notification_channel_description">Уведомления о приближении к камерам контроля скорости</string>
+    <string name="service_notification_title">Отслеживание камер</string>
+    <string name="service_notification_text">Приложение работает в фоновом режиме</string>
+    <string name="settings">Настройки</string>
+    <string name="update_camera_data">Обновить базу камер</string>
+    <string name="alert_distance">Дистанция предупреждения (м)</string>
+    <string name="enable_notifications">Включить уведомления</string>
+    <string name="enable_sound">Включить звук</string>
+    <string name="enable_vibration">Включить вибрацию</string>
+    <string name="camera_data_updated">База камер обновлена</string>
+    <string name="error_loading_cameras">Ошибка загрузки данных камер</string>
+    <string name="no_cameras_found">Камеры не найдены</string>
+    <string name="location_not_available">Местоположение недоступно</string>
+</resources>

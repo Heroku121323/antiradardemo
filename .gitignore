@@ -1,0 +1,19 @@
+/.gradle/
+/build/
+/app/build/
+/.idea/
+/.vscode/
+/local.properties
+*.iml
+*.apk
+
+# Не отправляем вспомогательную документацию
+/README.md
+/QUICK_START.md
+/APPETIZE_GUIDE.md
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+
